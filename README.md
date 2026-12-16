@@ -1,5 +1,8 @@
 # Induced Dependence
 
+**Autor:** Andrés Germán García  
+**Cita bibliográfica:** Germán García, A.
+
 ## A Unified Operational Framework across AI, Bell-Type Filtering, Biomedical Selection Systems, and Ecological Observation
 
 Induced Dependence is an operational framework for studying how filtering, selection, and observational constraints deform probabilistic states across scientific systems.
